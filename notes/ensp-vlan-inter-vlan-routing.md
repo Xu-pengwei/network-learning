@@ -334,3 +334,39 @@ PC 访问其他 VLAN 的网络时，将数据发送给默认网关，由交换�
 本次学习已经完成 VLAN 划分、Trunk 链路配置和跨 VLAN 通信验证。对于 Access、Trunk、VLANIF 的配置及基本作用已有初步认识，后续需要进一步巩固 802.1Q 标签、广播域隔离和三层转发过程。
 
 **后续学习方向：** 通过 Wireshark 抓包观察 802.1Q 标签，并继续学习交换机 MAC 地址表、生成树协议及路由基础。
+
+---
+
+## 相关知识与关联笔记
+
+### 网络基础
+
+- [[网络知识索引]]
+
+- [[ip-subnetting-basics]]
+
+
+### 交换技术
+
+- [[wireshark-vlan-8021q]]
+
+
+### 路由技术
+
+- [[ensp-static-routing-cross-subnet]]
+
+
+### 网络协议
+
+- [[wireshark-arp]]
+
+- [[wireshark-icmp]]
+
+
+### 后续学习
+
+- OSPF 动态路由
+
+- VLAN 间路由原理
+
+- 三层交换技术

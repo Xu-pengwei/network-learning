@@ -26,3 +26,12 @@ Thumbs.db
 # Local backups and nested repository
 /Python网络工具/backup-before-fix-*/
 /network-learning/
+
+# Obsidian private daily notes
+/daily/
+
+# Obsidian local application settings
+/.obsidian/
+
+# Temporary template test note
+/模板测试.md
